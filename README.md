@@ -20,7 +20,7 @@ Marcos V. Conde<sup>3</sup>
 </p>
 
 <p align="center">
-  <a href="https://alexvalgui.github.io/validating_cad_draws/paper.pdf"><img src="https://img.shields.io/badge/Paper-PDF-b31b1b?style=flat-square" alt="Paper (PDF)"></a>
+  <a href="https://openaccess.thecvf.com/content/ACCV2026W/CV4DC/html/Valverde_Teaching_Vision-Language_Models_to_validate_Technical_Drawings_and_CAD_Models_ACCVW_2026_paper.html"><img src="https://img.shields.io/badge/Paper-PDF-b31b1b?style=flat-square" alt="Paper (PDF)"></a>
   <a href="https://huggingface.co/alex-novineer/validating_cad_draws"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Models-ffcc00?style=flat-square" alt="Hugging Face"></a>
   <img src="https://img.shields.io/badge/ACCV%202026-CV4DC-blue?style=flat-square" alt="ACCV 2026 (CV4DC workshop)">
   <img src="https://img.shields.io/badge/Qwen3--VL-2B%20%7C%208B-6f42c1?style=flat-square" alt="Qwen3-VL">
